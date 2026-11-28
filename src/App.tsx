@@ -3,7 +3,7 @@
 
 function App() {
 return(
-  <div className="bg-red-200">Hello World!</div>
+  <div className="bg-red-200">جلاتو هاوس</div>
 )
 }
 
