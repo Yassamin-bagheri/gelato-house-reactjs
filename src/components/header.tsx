@@ -1,3 +1,4 @@
+// header section
 import type React from "react"
 
 export const Header : React.FC = () => {
