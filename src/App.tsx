@@ -1,9 +1,13 @@
 // import { useState } from 'react'
 
+import { Layout } from "./components"
+
 
 function App() {
 return(
-  <div className="bg-red-200">جلاتو هاوس</div>
+  <Layout>
+  <div>Hello</div>
+  </Layout>
 )
 }
 
