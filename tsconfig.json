@@ -4,13 +4,5 @@
   "references": [
     { "path": "./tsconfig.app.json" },
     { "path": "./tsconfig.node.json" }
-  ],
-
-  "compilerOptions": {
-    "ignoreDeprecations": "5.0", // Use 5.0 or 6.0 depending on your TS version
-
-    "paths": {
-      "@/*": ["/src"]
-    }
-  }
+  ]
 }
