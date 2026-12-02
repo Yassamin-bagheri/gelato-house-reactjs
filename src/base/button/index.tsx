@@ -9,6 +9,7 @@ type ButtonProps = {
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 // hashtables of functionsy
+
 // factory
 
 const buttonBaseStyles = "rounded-full outline-none";
@@ -64,8 +65,7 @@ export const Button: React.FC<ButtonProps> = ({
   );
 };
 
-// component composition
-
+// component composition example
 // write a component :
 // reusable
 // configureable
