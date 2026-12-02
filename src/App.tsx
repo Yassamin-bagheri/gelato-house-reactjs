@@ -1,9 +1,14 @@
 // import { useState } from 'react'
 
-import { Layout } from "./components";
+import { Layout } from "./components/layout";
+import HomePage from "./components/pages/home";
 
 function App() {
-  return <Layout>{/* {<div>کلیک کن</div>} */}</Layout>;
+  return (
+    <Layout>
+      <HomePage />
+    </Layout>
+  );
 }
 
 export default App;

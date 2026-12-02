@@ -1,6 +1,6 @@
 import type React from "react";
 import type { JSX } from "react/jsx-runtime";
-import { clx } from "../../utilities/clx";
+import { clx } from "../../../utilities/clx";
 
 type ButtonProps = {
   variant?: "contained" | "outlined" | "text";
