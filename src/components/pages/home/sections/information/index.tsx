@@ -17,28 +17,29 @@ const Information: React.FC = (): JSX.Element => {
   };
 
   return (
-    <div className="flex justify-between py-12">
-      <div className="flex gap-3 items-end">
-        <div>
-          {" "}
+    <div className="flex flex-col md:flex-row justify-between py-12 gap-5">
+      <div className="flex gap-3 justify-evenly items-center md:justify-start md:items-end">
+        <div className="flex-1.5">
           <Button
             variant="contained"
             onClick={() => setIsBranchModalShow(true)}
             size="small"
             icon={<ArrowBottom className="mt-1 mr-1" />}
             color="info"
+            fullWidth
           >
             شعبه شهرک غرب
           </Button>
         </div>
-
-        <div>
+        <div className="flex-2">
           <Button
             variant="contained"
             size="small"
             onClick={() => setIsNavigationModalShow(true)}
             icon={<ArrowBottom className="mt-1 mr-1" />}
             color="info"
+            fullWidth
+            disabled
           >
             محدوده سرویس‌دهی پیک
           </Button>

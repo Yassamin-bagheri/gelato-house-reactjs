@@ -1,35 +1,38 @@
-// header section
-import type React from "react";
+import { Button } from "../base/button";
 import Container from "../base/container";
 import Logo from "../base/logo";
-import { Button } from "../base/button";
+import { ThreeLineMenu } from "../icons/ThreeLineMenu";
 
 export const Header: React.FC = () => {
   return (
     <header>
       <Container>
-        <div className="flex justify-between items-center px-6 py-2">
-          <div>
-            <Logo />
+        <div className="flex justify-between items-center pb-7 md:pb-2 pt-3">
+          <div className="flex items-center gap-2.5">
+            <ThreeLineMenu stroke="#000" className="md:hidden" />
+            <div className="md:hidden">
+              <Logo size="small" />
+            </div>
+            <div className="hidden md:flex">
+              <Logo size="small" />
+            </div>
           </div>
-
           <div className="[&>Button]:mr-2 flex items-center">
             <div className="hidden md:flex">
               <Button
                 variant="text"
-                color="secondary"
+                color="primary"
                 onClick={() => {
-                  console.log("hello");
+                  console.log("Hello");
                 }}
               >
                 سفارش اینترنتی
               </Button>
-
               <Button
                 variant="text"
-                color="secondary"
+                color="primary"
                 onClick={() => {
-                  console.log("hello");
+                  console.log("Hello");
                 }}
               >
                 قوانین سایت
@@ -39,7 +42,7 @@ export const Header: React.FC = () => {
               variant="contained"
               color="primary"
               onClick={() => {
-                console.log("hello");
+                console.log("Hello");
               }}
             >
               ورود

@@ -7,6 +7,7 @@ type ButtonProps = {
   color?: "primary" | "secondary" | "info";
   size?: "small" | "medium" | "large";
   icon?: JSX.Element;
+  fullWidth?: boolean;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 // hashtables of functionsy
@@ -14,12 +15,12 @@ type ButtonProps = {
 // factory
 
 const buttonBaseStyles =
-  "rounded-full outline-none flex items-center justify-center";
+  "rounded-full outline-none flex items-center justify-center disabled:opacity-60 disabled:cursor-not-allowed";
 
 const variants = {
   contained: {
-    primary: "bg-primary-500 text-white",
-    secondary: "bg-secondary-500 text-white",
+    primary: "bg-primary-600 text-white",
+    secondary: "bg-secondary-600 text-white",
     info: "border border-1 border-gray-200 shadow-md bg-gray-50",
     sizes: {
       small: "px-5 py-2 text-sm",
@@ -58,6 +59,7 @@ export const Button: React.FC<ButtonProps> = ({
   color = "secondary",
   size = "medium",
   icon,
+  fullWidth = false,
   ...props
 }): JSX.Element => {
   return (
@@ -66,12 +68,13 @@ export const Button: React.FC<ButtonProps> = ({
         buttonBaseStyles,
         variants[variant][color],
         variants[variant]["sizes"][size],
+        fullWidth && "w-full",
       )}
       {...props}
     >
       {children}
       {/* conditional rendering */}
-      {icon && <span>{icon}</span>}
+      {icon && <span className="mt-1 mr-1">{icon}</span>}
     </button>
   );
 };
