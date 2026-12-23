@@ -5,7 +5,6 @@ import Container from "../../base/container";
 import Slider from "./sections/slider";
 import Innformation from "./sections/information";
 import Menu from "./sections/menu";
-
 const HomePage: React.FC = (): JSX.Element => {
   return (
     <>
