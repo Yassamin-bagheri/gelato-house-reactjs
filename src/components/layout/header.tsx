@@ -11,7 +11,7 @@ export const Header: React.FC = () => {
           <div className="flex items-center gap-2.5">
             <ThreeLineMenu stroke="#000" className="md:hidden" />
             <div className="md:hidden">
-              <Logo size="small" />
+              <Logo size="Xsmall" />
             </div>
             <div className="hidden md:flex">
               <Logo size="small" />
