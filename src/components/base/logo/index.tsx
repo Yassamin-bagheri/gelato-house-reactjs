@@ -2,11 +2,12 @@ import type React from "react";
 import type { JSX } from "react/jsx-runtime";
 
 type LogoProps = {
-  size?: "small" | "medium" | "large";
+  size?: "Xsmall" | "small" | "medium" | "large";
 };
 
 const sizes = {
-  small: { width: 40, height: 40 },
+  Xsmall: { width: 40, height: 40 },
+  small: { width: 50, height: 50 },
   medium: { width: 70, height: 70 },
   large: { width: 100, height: 100 },
 };

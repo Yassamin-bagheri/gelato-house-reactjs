@@ -45,7 +45,7 @@ const Information: React.FC = (): JSX.Element => {
           </Button>
         </div>
       </div>
-      <div className="flex py-2 px-14 justify-between border border-gray-200 rounded-2xl">
+      <div className="flex py-2 px-14 justify-between border border-gray-200 rounded-2xl bg-gray-50">
         <div className="flex items-center gap-2">
           <SvgHandBag className="text-4xl" />
           <div>
